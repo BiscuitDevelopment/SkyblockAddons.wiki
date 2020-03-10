@@ -41,7 +41,7 @@ Unfortunately, our Bakerators are here to help with the **Forge** version of Sky
 Have you tried launching normal (vanilla) 1.8.9 Minecraft before trying Forge? If not, make sure to do that first so everything downloads properly!
 
 ## Can you add this new crafting pattern to the mod?
-Sorry, chances are if we didn't add it yet it just isn't allowed. Skipping things like corner slots is not natural client behaviour so we can't add these weird crafting patterns :(
+Sorry, chances are if we didn't add it yet it just isn't allowed. Skipping things like corner slots is not natural client behaviour so we can't add these weird crafting patterns 😢
 
 ## Why are some features disabled for me?
 Some features, such as _Don't Break Sugar Cane Stems_ have been disabled due to Hypixel admins' request. They most likely won’t be enabled again.
