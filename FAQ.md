@@ -25,8 +25,23 @@ If you need help with the mod, please join our [Discord Server](https://discord.
 SkyblockAddons is only for 1.8.9 officially at the moment. 1.12.2 is coming officially soon, but for now, you can use a fork such as this one: https://github.com/Net-Coding/SkyblockAddons/releases.
 
 ## How do I report bugs?
-Please report issues on the [issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues). Before making a new report, please look through the page to check if your issue has already been reported. To report a new issue, click "New Issue" in the top right corner of the page and follow the instructions. Please give us as much detail as you can. Knowing the details will help us locate and fix the issue faster.
+Please report issues on the [issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues). Before making a new report, please look through the page to check if your issue has already been reported. To report a new issue, click "New Issue" in the top right corner of the page and click on "Bug Report". Please answer as many of the questions as you can. Knowing the details will help us locate and fix the issue faster.
 
 ## I have a suggestion, where do I put it?
-I have more than enough suggestions at the moment (like a lot), however if you insist, feel free to mention it in the channel #skyblock-addons-chat for biscuit to see.
+Please add it to the issues page and we'll review it. Go to the [issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues), click "New Issue", and pick "Feature Request".
 
+## How do I open the SkyblockAddons menu?
+You simply need to type the command `/sba` in chat. There is also a key binding (disabled by default) that you can set in the controls menu if you prefer.
+
+## I need help with Badlion’s sba!
+Unfortunately, our Bakerators are here to help with the **Forge** version of SkyblockAddons since Badlion’s (or other third party clients) isn’t ours.
+
+## I am getting a "jopt-simple" error when trying to start Forge!
+[Image of Error] (https://i.imgur.com/QqkPTJ8.png)
+Have you tried launching normal (vanilla) 1.8.9 Minecraft before trying Forge? If not, make sure to do that first so everything downloads properly!
+
+## Can you add this new crafting pattern to the mod?
+Sorry, chances are if we didn't add it yet it just isn't allowed. Skipping things like corner slots is not natural client behaviour so we can't add these weird crafting patterns :(
+
+## Why are some features disabled for me?
+Some features, such as _Don't Break Sugar Cane Stems_ have been disabled due to Hypixel admins' request. They most likely won’t be enabled again.
