@@ -3,12 +3,15 @@
 You can download the mod on the [releases page](https://github.com/BiscuitDevelopment/SkyblockAddons/releases).
 
 ## How do I install SkyblockAddons?
-You need to install Forge Client 1.8.9 to use SkyblockAddons. **Do NOT try opening the SkyblockAddons file directly or extracting it with a program such as WinRAR.**
-Once you have installed Forge, then place the SkyblockAddons file in your `/mods/` folder in your `/.minecraft/` folder.
+_You need to download and install Minecraft Forge for 1.8.9 before you can install SkyblockAddons.
+For instructions on how to install it, see our [Forge installation instructions](https://github.com/BiscuitDevelopment/SkyblockAddons/wiki/How-to-Install-Forge-for-Minecraft-1.8.9)._
+
+1. Download the latest version of SkyblockAddons from our [releases page](https://github.com/BiscuitDevelopment/SkyblockAddons/releases).
+2. Open your Minecraft folder. If you are unsure how to do this, please see the "Locating .minecraft" section of [this article](https://minecraft.gamepedia.com/.minecraft) or search on Google. If you chose a different folder for your Forge profile during the Forge installation, open that folder instead.
+3. Navigate to the "mods" folder.
+4. Move the SkyblockAddons file from your downloads into the "mods" folder.
 
 **Still confused?** View a tutorial video [here](https://www.youtube.com/watch?v=U3mQi_7WKV8).
-
-Download Forge 1.8.9 [here](https://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.8.9.html).
 
 ## My game is crashing, help!
 There are a few common issues for this.
