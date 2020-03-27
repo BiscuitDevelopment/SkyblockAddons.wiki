@@ -1,4 +1,4 @@
-_Note: This procedure is for the Minecraft Launcher. If you use a different launcher or client, please consult their instructions for installing Forge._
+_Note: This procedure is for the Minecraft Launcher. If you use a different launcher or client, please consult their instructions for installing Forge. If you prefer a video or have trouble with these instructions, please see this [tutorial video](https://www.youtube.com/watch?v=U3mQi_7WKV8)_.
 1. Go to [Minecraft Forge's download site](https://files.minecraftforge.net).
 2. Click on "1.8" on the left side of the page and click "1.8.9".
 3. The site will show two different forge versions: "Latest" and "Recommended". Under "Download Latest", please choose the appropriate installer for your OS. For Windows, choose the Windows Installer; for macOS and Linux, choose the Installer (it's the box to the bottom right of the Windows Installer).
