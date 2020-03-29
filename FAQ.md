@@ -10,6 +10,7 @@ For instructions on how to install it, see our [Forge installation instructions]
 2. Open your Minecraft folder. If you are unsure how to do this, please see the "Locating .minecraft" section of [this article](https://minecraft.gamepedia.com/.minecraft) or search on Google. If you chose a different folder for your Forge profile during the Forge installation, open that folder instead.
 3. Navigate to the "mods" folder.
 4. Move the SkyblockAddons file from your downloads into the "mods" folder.
+5. Start Forge and play Skyblock! 😄 
 
 **Still confused?** View a tutorial video [here](https://www.youtube.com/watch?v=U3mQi_7WKV8).
 
