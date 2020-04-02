@@ -3,6 +3,8 @@
 You can download the mod on the [releases page](https://github.com/BiscuitDevelopment/SkyblockAddons/releases).
 
 ## How do I install SkyblockAddons?
+**Required:** Minecraft Forge 1.8.9 - 11.15.1.2318 or higher
+
 _You need to download and install Minecraft Forge for 1.8.9 before you can install SkyblockAddons.
 For instructions on how to install it, see our [Forge installation instructions](https://github.com/BiscuitDevelopment/SkyblockAddons/wiki/How-to-Install-Forge-for-Minecraft-1.8.9)._
 
