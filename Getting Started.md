@@ -39,9 +39,8 @@ The mod supports many languages thanks to the efforts of our amazing translators
 Language button and select a language. Your currently selected language is shown on the language button. We currently
 support the following languages:
 <details>
-    <summary>Click to expand!</summary>
+    <summary>Supported Languages (click to expand!)</summary>
     
-    #### Supported Languages
     - English (US)
     - 繁体中文
     - 简体中文
