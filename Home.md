@@ -4,4 +4,4 @@ Here, you'll find guides on installing and using the mod, and answers for your f
 brand new so there isn't much here at the moment. Please see our [Discord server](https://discord.gg/PqTAEek) if what
 you're looking for isn't covered here.
 
-If you've just installed the mod, please see our [Getting Started](Getting%20Started.md) page for some helpful tips!
+If you've just installed the mod, please see our [Getting Started](https://github.com/BiscuitDevelopment/SkyblockAddons/wiki/Getting-Started) page for some helpful tips!
