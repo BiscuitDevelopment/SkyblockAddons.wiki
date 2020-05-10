@@ -1,0 +1,98 @@
+# The SkyblockAddons Menu
+![SkyblockAddons Menu](images/menu.png)
+
+## Opening and Closing the Menu
+There are two ways to open the menu. The first is the SkyblockAddons command. Typing `/sba` into chat will open
+the menu. The second is the "Open Menu" key binding. It is disabled by default. To enable it, open the Minecraft
+controls menu, scroll down to the SkyblockAddons section, find the key binding, and set it to a key of your choice.
+After it's set, press the key you chose to open the menu.
+
+To close the menu, press `Esc`.
+
+## Navigating the Menu
+At the top of the menu, the mod's name and version are displayed along with a banner along with some buttons. The banner
+shows a featured page which may change from time to time. The first button (the Github button) links to the mod's 
+repository on Github. The other two link to Biscuit's Discord server and Youtube channel.
+
+### Features
+The feature toggles (all the on/off switches in the middle) enable and disable the individual features of the mod.
+Click on a switch to toggle a feature on/off. There are many pages of features so there are two arrow keys at the bottom
+of the menu to navigate through them. There is also a search bar above the feature toggles that lets you search for 
+features by name. Some features have a tag below them like `Contrib. DidiSkywalker`. These tags indicate who made the
+feature.
+
+Some features have additional settings associated with them as indicated by the cog icon (:gear:) next to their switch.
+Clicking on the icon opens a menu containing the feature's settings. To return to the main menu, press `Esc`.
+
+![Additional settings menu of the Birch Park Rainmaker Timer](images/feature%20sub-settings.png)
+
+_The additional settings menu of the Birch Park Rainmaker Timer feature_
+
+### General Settings
+The menu has a General Settings page that is accessed by pressing the General Settings button in the top right. This
+menu contains settings that change the appearance of all parts of the mod.
+
+![The General Settings page](images/general%20settings.png)
+
+### Language Settings
+The mod supports many languages thanks to the efforts of our amazing translators. To change the mod language, press the
+Language button and select a language. Your currently selected language is shown on the language button. We currently
+support the following languages:
+<details>
+    <summary>Click to expand!</summary>
+    
+    #### Supported Languages
+    - English (US)
+    - 繁体中文
+    - 简体中文
+    - हिन्दी
+    - Español (México)
+    - Español (España)
+    - Français (France)
+    - العربية
+    - русский
+    - Português (Portugal)
+    - Português (Brasil)
+    - Deutsch
+    - 日本語
+    - Türkçe
+    - 한국어
+    - Tiếng Việt
+    - Italiano
+    - ภาษาไทย
+    - Filipino
+    - Български
+    - Hrvatski
+    - Čeština
+    - Dansk
+    - Nederlands
+    - Suomi
+    - עברית
+    - Magyar
+    - Gaeilge
+    - Lietuvių
+    - Norsk
+    - Polski
+    - Română
+    - Srpski
+    - Svenska
+    - PiARRate English
+    - Biscuitish
+    - OwO wanguage uwu
+</details>
+
+### GUI Edit Menu
+This menu is where you can adjust the locations, sizes, and colours of all the HUD elements in SkyblockAddons.
+
+![The GUI Edit Menu](images/edit%20gui.png)
+
+#### Moving Features
+Drag a feature to move it around. The "Reset Locations" button moves them back to their original locations. 
+
+#### Resizing Features
+Drag the squares in the corners of a feature to resize it. Press the "Rescale Features" button to toggle these
+squares on and off. The "Resize Bars" button toggles the corner squares for the health and mana bars only.
+
+#### Changing Text Colors
+Press the color wheel icon to change the color of the feature's text. The "Show Color Icons"
+button toggles the color wheel icons on and off.
