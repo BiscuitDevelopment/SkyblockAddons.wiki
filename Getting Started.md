@@ -81,7 +81,7 @@ support the following languages:
 </details>
 
 ### GUI Edit Menu
-This menu is where you can adjust the locations, sizes, and colours of all the HUD elements in SkyblockAddons.
+This menu is where you can adjust the locations, sizes, and colors of all the HUD elements in SkyblockAddons.
 
 ![The GUI Edit Menu](images/edit%20gui.png)
 
