@@ -1,6 +1,11 @@
 # Frequently Asked Questions
 ## Where can I download SkyblockAddons?
-You can download the latest release [here](https://biscuit.codes/mods/skyblockaddons/downloadversion/?v=latest). If you want to view the patch notes as well, view channel #releases in the discord.
+You can download the latest release [here](https://biscuit.codes/mods/skyblockaddons/downloadversion/?v=latest). 
+If you want to view the patch notes as well, see the #releases channel in the Discord server.
+
+## Which Minecraft versions are supported?
+Currently, the mod supports only 1.8.9. We are working to port it to 1.12.2 and 1.16 in the future. For now, 
+you can use a fork such as this one for 1.12: https://github.com/Net-Coding/SkyblockAddons/releases.
 
 ## How do I install SkyblockAddons?
 **Required:** Minecraft Forge 1.8.9 - 11.15.1.2318 or higher
@@ -9,7 +14,8 @@ _You need to download and install Minecraft Forge for 1.8.9 before you can insta
 For instructions on how to install it, see our [Forge installation instructions](https://github.com/BiscuitDevelopment/SkyblockAddons/wiki/How-to-Install-Forge-for-Minecraft-1.8.9)._
 
 1. Download the latest version of SkyblockAddons from [here](https://biscuit.codes/mods/skyblockaddons/downloadversion/?v=latest).
-2. Open your Minecraft folder. If you are unsure how to do this, please see the "Locating .minecraft" section of [this article](https://minecraft.gamepedia.com/.minecraft) or search on Google. If you chose a different folder for your Forge profile during the Forge installation, open that folder instead.
+2. Open your Minecraft folder. If you are unsure how to do this, please see the "Locating .minecraft" section of [this article](https://minecraft.gamepedia.com/.minecraft) or search on Google.
+   If you chose a different folder for your Forge profile during the Forge installation, open that folder instead.
 3. Navigate to the "mods" folder.
 4. Move the SkyblockAddons file from your downloads into the "mods" folder.
 5. Start Forge and play Skyblock! 😄 
@@ -22,21 +28,20 @@ There are a few common issues for this.
 2. Make sure your mod files are all .jar files and **are NOT extracted into folders with a program such as WinRAR**.
 
 Not the issue? Please let your game crash one more time, and send Biscuit your logs in a direct message and he can help you out.
-You can find your logs in your `/.minecraft/` folder, in a folder called `/logs/`. The file will be literally called "latest", so either look out for that or use the search feature. Once you have found the file, simply drag it into discord to upload it.
+You can find your logs in your `/.minecraft/` folder, in a folder called `/logs/`. The file will be literally called "latest", so either look out for that or use the search feature.
+Once you have found the file, simply drag it into Discord to upload it.
 
 ## Where can I ask for help?
-If you are in the discord server, please go the #sba-support-help channel to get help with any issues!
-
-If you aren't in the discord yet, please [join our discord server](https://discord.gg/PqTAEek). We'll be happy to answer your questions!
-
-## Will you update the mod for later Minecraft versions?
-SkyblockAddons is only for 1.8.9 officially at the moment. More versions may be coming in the future, but our main priority is 1.8.9 since that is the version that Hypixel mainly supports as well.
+If you need help with the mod, please join our [Discord Server](https://discord.gg/biscuit). We'll be happy to answer your questions in the _sba-support-and-chat_ channel.
 
 ## How do I report bugs?
-Please report issues on the [github issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues). Before making a new report, please look through the page to check if your issue has already been reported. To report a new issue, click "New Issue" in the top right corner of the page and click on "Bug Report". Please answer as many of the questions as you can. Knowing the details will help us locate and fix the issue faster.
+Please report issues on the [issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues). Before making a new report, please look through the page to check if your issue has already been reported.
+To report a new issue, click "New Issue" in the top right corner of the page and click on "Bug Report". Please answer as many of the questions as you can. Knowing the details will help us locate and fix the issue faster.
 
 ## I have a suggestion, where do I put it?
-Please visit our suggestions page [here](https://skyblockaddons.featureupvote.com/). The most popular suggestions will eventually be looked at and added in a future update.
+Please post it to our [suggestions site](https://skyblockaddons.featureupvote.com/). 
+Before posting a suggestion, please make sure it hasn't been posted already.
+The most popular suggestions will eventually be looked at and added in a future update.
 
 ## How do I open the SkyblockAddons menu?
 You simply need to type the command `/sba` in chat. There is also a key binding (disabled by default) that you can set in the controls menu if you prefer.

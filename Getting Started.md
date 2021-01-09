@@ -19,7 +19,7 @@ The feature toggles (all the on/off switches in the middle) enable and disable t
 Click on a switch to toggle a feature on/off. There are many pages of features so there are two arrow keys at the bottom
 of the menu to navigate through them. There is also a search bar above the feature toggles that lets you search for 
 features by name. Some features have a tag below them like `Contrib. DidiSkywalker`. These tags indicate who made the
-feature.
+feature. You can click on the globe icon next to the contributor's name to visit their personal website.
 
 Some features have additional settings associated with them as indicated by the cog icon (:gear:) next to their switch.
 Clicking on the icon opens a menu containing the feature's settings. To return to the main menu, press `Esc`.
@@ -33,6 +33,29 @@ The menu has a General Settings page that is accessed by pressing the General Se
 menu contains settings that change the appearance of all parts of the mod.
 
 ![The General Settings page](images/general%20settings.png)
+
+#### Chroma Color Mode
+This setting determines how chroma features change color. The "All The Same Color" option makes all chroma features
+cycle through one color at a time. The "Color Fade" option uses a gradient that moves across the length of all chroma
+text features. The health and mana bars will still cycle through one color at a time.
+
+All One Color | Color Fade
+------------- | ----------
+![Appearance of All One Color Mode](images/all%20one%20color.png) | ![Appearance of Color Fade Mode](images/color%20fade.png)
+
+#### Chroma Fade Width
+[To do]
+
+#### Chroma Speed
+This setting determines how quickly chroma features change color. 
+
+#### Text Style
+This setting changes the appearance of all text throughout the mod's features, not including the menu. There are two
+styles to choose from. Style one has a shadow behind the text while style two gives it a black border.
+
+Style One | Style Two
+--------- | ---------
+![Text Style One](images/text%20style%20one.png) | ![Text Style Two](images/text%20style%20two.png)
 
 ### Language Settings
 The mod supports many languages thanks to the efforts of our amazing translators. To change the mod language, press the
@@ -63,7 +86,6 @@ support the following languages:
     - Български
     - Hrvatski
     - Čeština
-    - Dansk
     - Nederlands
     - Suomi
     - עברית
@@ -78,6 +100,7 @@ support the following languages:
     - PiARRate English
     - Biscuitish
     - OwO wanguage uwu
+    - LOLCAT
 </details>
 
 ### GUI Edit Menu
