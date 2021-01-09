@@ -57,6 +57,10 @@ Style One | Style Two
 --------- | ---------
 ![Text Style One](images/text%20style%20one.png) | ![Text Style Two](images/text%20style%20two.png)
 
+#### Warning Duration
+This setting changes how long pop-up warnings like full inventory warning or special zealot warning stay on the screen.
+It is incremented in seconds.
+
 ### Language Settings
 The mod supports many languages thanks to the efforts of our amazing translators. To change the mod language, press the
 Language button and select a language. Your currently selected language is shown on the language button. We currently
