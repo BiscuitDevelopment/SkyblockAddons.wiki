@@ -1,4 +1,4 @@
-This is a list of all the features in SkyblockAddons. Eventually, we plan to add documentation for the usage of
+This is a list of all the features in SkyblockAddons as of version 1.5.5. Eventually, we plan to add documentation for the usage of
 individual features.
 
 * "Minion Cannot Reach" Warning
