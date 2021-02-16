@@ -16,4 +16,4 @@ _A screenshot of the online hash tool with the calculated hash of SkyblockAddons
 ## 3. Check to see if the hashes match
 Make sure your mouse cursor is on the line with the first hash and at the left edge of the window. Then press `CTRL + F` or `⌘ + F` if you are on a Mac. A "find" window will open. Paste the hash you copied into the window. Click "Find Next" and the hash you pasted in step one should be highlighted. Click the button again and the second hash should become highlighted. This means that both hashes match and the file you downloaded is legitimate. If only one hash is highlighted, then the two hashes do not match. If they do not match, re-download the mod from one of the safe sources.
 
-![Video of the process of comparing two file hashes in Notepad](media/videos/comparing%20hashes.mp4)
+![Video of the process of comparing two file hashes in Notepad](media/videos/comparing%20hashes.gif)
