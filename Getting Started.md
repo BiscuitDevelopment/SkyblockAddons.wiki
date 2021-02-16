@@ -1,5 +1,5 @@
 # The SkyblockAddons Menu
-![SkyblockAddons Menu](images/menu.png)
+![SkyblockAddons Menu](media/images/menu.png)
 
 ## Opening and Closing the Menu
 There are two ways to open the menu. The first is the SkyblockAddons command. Typing `/sba` into chat will open
@@ -24,7 +24,7 @@ feature. You can click on the globe icon next to the contributor's name to visit
 Some features have additional settings associated with them as indicated by the cog icon (:gear:) next to their switch.
 Clicking on the icon opens a menu containing the feature's settings. To return to the main menu, press `Esc`.
 
-![Additional settings menu of the Birch Park Rainmaker Timer](images/feature%20sub-settings.png)
+![Additional settings menu of the Birch Park Rainmaker Timer](media/images/feature%20sub-settings.png)
 
 _The additional settings menu of the Birch Park Rainmaker Timer feature_
 
@@ -32,7 +32,7 @@ _The additional settings menu of the Birch Park Rainmaker Timer feature_
 The menu has a General Settings page that is accessed by pressing the General Settings button in the top right. This
 menu contains settings that change the appearance of all parts of the mod.
 
-![The General Settings page](images/general%20settings.png)
+![The General Settings page](media/images/general%20settings.png)
 
 #### Chroma Color Mode
 This setting determines how chroma features change color. The "All The Same Color" option makes all chroma features
@@ -41,7 +41,7 @@ text features. The health and mana bars will still cycle through one color at a 
 
 All One Color | Color Fade
 ------------- | ----------
-![Appearance of All One Color Mode](images/all%20one%20color.png) | ![Appearance of Color Fade Mode](images/color%20fade.png)
+![Appearance of All One Color Mode](media/images/all%20one%20color.png) | ![Appearance of Color Fade Mode](media/images/color%20fade.png)
 
 #### Chroma Fade Width
 [To do]
@@ -55,7 +55,7 @@ styles to choose from. Style one has a shadow behind the text while style two gi
 
 Style One | Style Two
 --------- | ---------
-![Text Style One](images/text%20style%20one.png) | ![Text Style Two](images/text%20style%20two.png)
+![Text Style One](media/images/text%20style%20one.png) | ![Text Style Two](media/images/text%20style%20two.png)
 
 #### Warning Duration
 This setting changes how long pop-up warnings like full inventory warning or special zealot warning stay on the screen.
@@ -110,7 +110,7 @@ support the following languages:
 ### GUI Edit Menu
 This menu is where you can adjust the locations, sizes, and colors of all the HUD elements in SkyblockAddons.
 
-![The GUI Edit Menu](images/edit%20gui.png)
+![The GUI Edit Menu](media/images/edit%20gui.png)
 
 #### Moving Features
 Drag a feature to move it around. The "Reset Locations" button moves them back to their original locations. 
