@@ -13,6 +13,8 @@ you can use a fork such as this one for 1.12: https://github.com/Net-Coding/Skyb
 _You need to download and install Minecraft Forge for 1.8.9 before you can install SkyblockAddons.
 For instructions on how to install it, see our [Forge installation instructions](https://github.com/BiscuitDevelopment/SkyblockAddons/wiki/How-to-Install-Forge-for-Minecraft-1.8.9)._
 
+_Before installing, please check our [Incompatible Mods List](https://github.com/BiscuitDevelopment/SkyblockAddons/wiki/Incompatible-Mods) and remove any incompatible mods to ensure SkyblockAddons functions correctly._
+
 1. Download the latest version of SkyblockAddons from [here](https://biscuit.codes/mods/skyblockaddons/downloadversion/?v=latest).
 2. Open your Minecraft folder. If you are unsure how to do this, please see the "Locating .minecraft" section of [this article](https://minecraft.gamepedia.com/.minecraft) or search on Google.
    If you chose a different folder for your Forge profile during the Forge installation, open that folder instead.
@@ -46,7 +48,7 @@ The most popular suggestions will eventually be looked at and added in a future 
 ## How do I open the SkyblockAddons menu?
 You simply need to type the command `/sba` in chat. There is also a key binding (disabled by default) that you can set in the controls menu if you prefer.
 
-## I need help with Badlion’s sba!
+## I need help with Badlion’s SBA!
 Unfortunately, our Bakerators are here to help with the **Forge** version of SkyblockAddons since Badlion’s (or other third party clients) isn’t ours.
 
 ## Can you add this new crafting pattern to the mod?
