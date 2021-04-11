@@ -34,7 +34,7 @@ You can find your logs in your `/.minecraft/` folder, in a folder called `/logs/
 Once you have found the file, simply drag it into Discord to upload it.
 
 ## Where can I ask for help?
-If you need help with the mod, please join our [Discord Server](https://discord.gg/biscuit). We'll be happy to answer your questions in the _sba-support-and-chat_ channel.
+If you need help with the mod, please join our [Discord Server](https://discord.gg/zWyr3f5GXz). We'll be happy to answer your questions in the _sba-support-and-chat_ channel.
 
 ## How do I report bugs?
 Please report issues on the [issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues). Before making a new report, please look through the page to check if your issue has already been reported.
