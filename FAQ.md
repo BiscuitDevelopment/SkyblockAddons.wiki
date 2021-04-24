@@ -29,12 +29,11 @@ There are a few common issues for this.
 1. Make sure you only have 1.8.9 mods in the mods folder. For example, if you leave in Optifine 1.12, it will crash. Please check and make sure there are no sneaky mods from other versions left in the folder.
 2. Make sure your mod files are all .jar files and **are NOT extracted into folders with a program such as WinRAR**.
 
-Not the issue? Please let your game crash one more time, and send Biscuit your logs in a direct message and he can help you out.
-You can find your logs in your `/.minecraft/` folder, in a folder called `/logs/`. The file will be literally called "latest", so either look out for that or use the search feature.
-Once you have found the file, simply drag it into Discord to upload it.
+Not the issue? Please send a message to the `#🙋sba-support-and-chat` channel in our [Discord Server](https://discord.gg/zWyr3f5GXz).
+We'll be happy to help you out!
 
 ## Where can I ask for help?
-If you need help with the mod, please join our [Discord Server](https://discord.gg/zWyr3f5GXz). We'll be happy to answer your questions in the _sba-support-and-chat_ channel.
+If you need help with the mod, please join our [Discord Server](https://discord.gg/zWyr3f5GXz). We'll be happy to answer your questions in the `#🙋sba-support-and-chat` channel.
 
 ## How do I report bugs?
 Please report issues on the [issues page](https://github.com/BiscuitDevelopment/SkyblockAddons/issues). Before making a new report, please look through the page to check if your issue has already been reported.
@@ -56,6 +55,11 @@ Sorry, chances are if we didn't add it yet it just isn't allowed. Skipping thing
 
 ## Why are some features disabled for me?
 Some features, such as _Don't Break Sugar Cane Stems_ have been disabled due to Hypixel admins' request. They most likely won’t be enabled again.
+
+## Is SkyblockAddons okay to use with the new Hypixel mod rules?
+Yes, SkyblockAddons is still safe to use. We have disabled all the features that were disallowed by the new rules.
+These features have been disabled in all versions of the mod v1.3.0 and above.
+However, we recommend that you update to the latest release to get the latest bug fixes.
 
 ## I am getting a "jopt-simple" error when trying to start Forge!
 ![Image of Error](https://i.imgur.com/QqkPTJ8.png)
