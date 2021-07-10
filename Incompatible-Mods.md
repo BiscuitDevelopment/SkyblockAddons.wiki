@@ -2,10 +2,9 @@ The following mods are incompatible with SkyblockAddons and these incompatibilit
 
 * LabyMod
 * Orange's Old Animations Mod
+* Orange's SimpleMods (partial)
 * Better FPS Limiter
-* Patcher (partial, fixed in 1.6.0 beta)
 
 ## Details
-### Patcher
-Lock slots does not work with Patcher's mouse bind fix. When a hotbar key is set to a mouse button, using it bypasses
-locked slots. This has been fixed in 1.6.0 beta 10.
+### Orange's SimpleMods
+SBA causes this mod's armor display to show twice instead of once on screen. We recommend turning the armor display off or using a different mod to display your armor.
