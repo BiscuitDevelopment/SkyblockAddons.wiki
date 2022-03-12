@@ -1,0 +1,112 @@
+# Beta v1.7.0-beta.2
+
+## New Features
+- Add error screen when an essential file fails to load
+- Asynchronous data file fetching
+
+## Changes
+- Separate the salvage and collected essences counter to avoid conflicts in the future (@iHDeveloper)
+- Reduce amount of copy-pasted stuff in DataUtils
+- Load config and data files in pre-init instead of post
+- Change default developer mode key to Lmenu for macOS (@RayDeeUx)
+- Make dev mode setting persist across restarts
+- Add dev mode toggle in general settings
+- Separate show Skyblock item ID feature from dev mode
+- Add a toggle for leather backpack opening sound
+- Name loggers by fully qualified class names to enable filtering
+- Cut down on unnecessary logger instantiations
+- Adjust a few error messages
+- Remove ServerGuiConsole appender from log config since we don't need it
+
+## Bug Fixes
+- Fix some features still running when disabled
+  - Dragon tracker
+  - Slayer tracker
+  - Rain timer
+  - Fetchur display
+- Fix crash due to pressing keys on file loading error screen
+- Fix crashes due to missing online data checks
+- Fix chroma methods running when player is not on Skyblock
+- Fix crash due to logger thread safety on splash screen
+- Preliminary fix for map offset (does not work in all cases) (@My-Name-Is-Jeff)
+- Fix the dungeons check (@My-Name-Is-Jeff)
+- Fix crash if shader didn't load (@My-Name-Is-Jeff)
+- Fix game freeze when loading data files gets stuck
+- Fix color code symbol showing in spirit sceptre display (@nopothegamer)
+- Fix Salvage essence regex not detecting a number with more than one digit (@iHDeveloper)
+- Fix string not found error spam
+- Fix leather backpack opening sound conflicting with default Skyblock backpack opening sound
+- Fix some warnings
+
+## SHA-256 Hash
+Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
+`d7972de26b8bf219921f2cca4c33d9ea89f9b21f4cc2577b6fd233bb422290ed`
+
+---
+
+# Beta v1.7.0-beta.1 build 6934
+
+This late night build fixes a freeze issue discovered by @Shy#9999. Thank you for reporting it!
+
+## Bug Fixes
+- Fix an infinite loop that occurs in backpack caching in certain situations
+- Fix reforge filter showing on advanced reforge menus
+- Improve performance of inventory type detection and backpack caching
+- Fix crash when purse value matches an empty String
+
+## SHA-256 Hash
+Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
+`5edaf4cba56654ad25454b8d17b8a9238ad7925ee797b506e08b8a1e4a82768e`
+
+---
+
+# Beta v1.7.0-beta.1
+
+Hi everyone, this beta adds some new features and fixes some long-standing issues.
+
+## New Features
+- Bal Boss spawn alert (@nopothegamer)
+- Brood Mother spawn alert (@TimoLob)
+- Auction outbid alert (@skycatminepokie)
+- Jacob's Farming Contest timer (@IRONM00N)
+- Spirit Sceptre/Wither Blade damage display (@RobotHanzo)
+- Hide players at hub spawn point (@RobotHanzo)
+- Reset zealot counter command
+
+## Changes
+- Remove API features temporarily due to Slothpixel no longer being able to handle our requests
+- Add a switch to turn off replacing Roman Numerals in item names to cover an edge case where items with custom names may appear to have Roman numerals when it isn't intended
+- Add new warp locations to fancy warp menu (@nopothegamer)
+- Change tab effect display to be disabled by default (@nopothegamer)
+- Re-arrange some deep caverns warp locations so they fit better (@nopothegamer)
+- Add Smite VII to slayer tracker
+- Remove underline from dungeon secrets display
+- Remove patreon button
+- Add bits option to Discord RPC
+- Add new Skyblock locations (@nopothegamer)
+- Update translations
+
+## Bug Fixes
+- Make drill fuel bar work with new drills (@nopothegamer)
+- Fix Fetchur item display (@nopothegamer)
+- Fix skill xp display for xp ending in 'k'
+- Fix a few crashes
+- Improve action bar parsing
+- Fix skill display flashing just before it fades out
+- Fix reforge filter scaling on large GUI scales
+- Fix chroma incompatibility with Patcher v1.6.0+ (@My-Name-Is-Jeff)
+- Fix Discord RPC coins balance
+- Salvage essence GUI doesn't hide when toggled off (@nopothegamer)
+- Fix backpack previews not working with skinned backpacks (@nopothegamer)
+- Fix various other bugs
+
+## Known Issues
+- Slayer tracker doesn't work with drops that go into slayer sack
+- API-related features don't work
+
+## Credits
+Thank you to everyone who contributed new features and fixes to this release! Thank you @nopothegamer for merging everything and helping me fix bugs as well as @ImRodry for managing translations!
+
+## SHA-256 Hash
+Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
+`0323477e263c97dd2e2b4142bd36cb434c022c16e8bb7855bb139ee03baa49c4`
