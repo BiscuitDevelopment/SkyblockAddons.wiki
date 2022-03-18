@@ -1,3 +1,37 @@
+# Beta v1.7.0-beta.3
+
+## Changes
+- Edit dungeon map player marker scaling
+
+## Bug Fixes
+- Fix Crystal Hollows and Forge warps not being clickable for non-MVP+ players despite being unlocked (#609)
+- Fix dungeon map markers being offset
+- Data downloading improvements
+  - Increase timeouts for requests
+  - Retry requests twice before failing
+  - Use Crowdin CDN for localized strings
+  - Don't download online strings for English
+  - Add root cause message to LoadingException
+  - Add error message in chat for failed requests when player joins Skyblock
+  - Fix delayed flag change after changing language
+
+## SHA-256 Hash
+Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
+`9c068282c92717a8264420b653cdd19e3880189f8afa41f033ba59ea9237cd53`
+
+---
+
+# Beta v1.7.0-beta.2 build 7042
+
+## Bug Fixes
+- Fix issue causing users in China to be unable to use the mod
+
+## SHA-256 Hash
+Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
+`95815a58314be028d55dfbcb52caeb0bad9ffeb7a7cf3d63ce91b75ec668c863`
+
+---
+
 # Beta v1.7.0-beta.2
 
 ## New Features
