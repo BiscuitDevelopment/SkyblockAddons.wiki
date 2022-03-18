@@ -1,8 +1,5 @@
 # Beta v1.7.0-beta.3
 
-## Changes
-- Edit dungeon map player marker scaling
-
 ## Bug Fixes
 - Fix Crystal Hollows and Forge warps not being clickable for non-MVP+ players despite being unlocked (#609)
 - Fix dungeon map markers being offset
@@ -17,7 +14,7 @@
 
 ## SHA-256 Hash
 Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
-`9c068282c92717a8264420b653cdd19e3880189f8afa41f033ba59ea9237cd53`
+`ea35e64fe28e9400358d0e820e05af72d2f1514bcdb93b15678b3e3aa57421aa`
 
 ---
 
