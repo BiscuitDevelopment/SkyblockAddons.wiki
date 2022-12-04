@@ -1,3 +1,6 @@
+# Update Dec. 3, 2022
+Mojang now prohibits newer Java versions. Please follow the workaround here: https://bugs.mojang.com/browse/MCL-18306
+
 # The Issue
 
 If you try to launch Minecraft 1.8.9 on an Apple Silicon Mac (with M1/M2 processor), you will be greeted by this error:
