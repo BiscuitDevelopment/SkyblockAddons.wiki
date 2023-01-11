@@ -28,6 +28,12 @@
 - Update Discord button icon (@ImUnKnownGoDz)
 - Change Trevor Trapper cooldown from 60s to 30s (@Prifabu)
 
+## SHA-256 Hash
+Please see [How to Verify the File Hash](/How-to-Verify-the-File-Hash) for more details.
+`7b65c39cc4ca30a8554ffc3d8b24c02b2bc5c34273edf76ea5539dc63b010849`
+
+---
+
 # Release v1.7.0
 
 ## New Features
